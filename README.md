@@ -31,10 +31,13 @@
 
 
 ## Study Contents
-├── Weekly Lecture Sessions
-├── Lecture Notes
-├── Math Foundations
-└── Additional Resources
+├── Weekly Lecture Sessions  
+
+├── Lecture Notes  
+
+├── Math Foundations  
+
+└── Additional Resources  
 
 
 ## Repository Structure
